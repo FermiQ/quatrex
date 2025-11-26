@@ -1,0 +1,51 @@
+# Quatrex Source Code Mind Map
+
+This mind map provides a visual overview of the source code structure of the `quatrex` project.
+
+- **`quatrex`**
+  - **`__about__.py`**: Metadata about the project.
+  - **`__init__.py`**: Package initializer.
+  - **`bandstructure`**: Handles the electronic band structure of materials.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`band_edges.py`**: Computes band edges.
+    - **`contact.py`**: Models electrical contacts.
+  - **`cli`**: Command-line interface for the project.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`main.py`**: Main entry point for the CLI.
+  - **`core`**: Core functionalities of the project.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`compute_config.py`**: Configuration for computations.
+    - **`constants.py`**: Physical constants.
+    - **`observables.py`**: Computes physical observables.
+    - **`quatrex_config.py`**: Main configuration for `quatrex`.
+    - **`scba.py`**: Self-Consistent Born Approximation.
+    - **`sse.py`**: Scattering Self-Energy.
+    - **`statistics.py`**: Statistical mechanics utilities.
+    - **`subsystem.py`**: Defines subsystems of the physical model.
+    - **`utils.py`**: Utility functions.
+  - **`coulomb_screening`**: Handles Coulomb screening effects.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`polarization.py`**: Computes polarization.
+    - **`solver.py`**: Solver for Coulomb screening.
+  - **`electron`**: Electron-related functionalities.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`solver.py`**: Main solver for electron properties.
+    - **`sse_coulomb_screening.py`**: SSE due to Coulomb screening.
+    - **`sse_fock.py`**: SSE due to Fock exchange.
+    - **`sse_phonon.py`**: SSE due to electron-phonon interaction.
+    - **`sse_photon.py`**: SSE due to electron-photon interaction.
+  - **`examples`**: Example usage of the project.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`_downloader.py`**: Downloads example files.
+    - **`_manifest.toml`**: Manifest of example files.
+  - **`phonon`**: Phonon-related functionalities.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`polarization.py`**: Computes phonon polarization.
+    - **`solver.py`**: Solver for phonon properties.
+  - **`photon`**: Photon-related functionalities.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`polarization.py`**: Computes photon polarization.
+    - **`solver.py`**: Solver for photon properties.
+  - **`post_processing`**: Post-processing of simulation results.
+    - **`__init__.py`**: Sub-package initializer.
+    - **`plot_ldos.py`**: Plots the Local Density of States (LDOS).
