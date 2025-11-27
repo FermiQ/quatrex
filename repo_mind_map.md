@@ -1,0 +1,30 @@
+
+```mermaid
+mindmap
+  root((quatrex))
+    docs
+    examples
+    scripts
+    src
+      qttools
+        comm
+        datastructures
+        greens_function_solver
+        kernels
+        lyapunov
+        nevp
+        obc
+        profiling
+        utils
+      quatrex
+        bandstructure
+        cli
+        core
+        coulomb_screening
+        electron
+        examples
+        phonon
+        photon
+        post_processing
+    tests
+```
